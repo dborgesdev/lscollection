@@ -1,0 +1,16 @@
+{
+  "routes": ["/", "/loja/", "/loja/?q=blazer", "/categoria/blazers/", "/colecao/ls-essencial/", "/produto/blazer-alfaiataria-premium/", "/favoritos/", "/carrinho/", "/sobre/", "/contato/"],
+  "viewports": ["320x700", "375x812", "768x1024", "1024x768", "1440x900"],
+  "tsconfig": "tsconfig.json",
+  "credit": { "text": "Desenvolvido por Douglas Borges - Smart Local", "url": "https://smartlocal.com.br/" },
+  "whatsapp": { "phone": "5519999999999", "message": "Olá! Gostaria de saber mais sobre a LS Collection." },
+  "blueprints": {
+    "/@1440x900": "docs/visual/home-reference.png",
+    "/@375x812": "docs/visual/blueprint-mobile.png",
+    "/produto/blazer-alfaiataria-premium/@1440x900": "docs/visual/blueprint-product.png"
+  },
+  "assertions": [
+    { "id": "cta-home", "route": "/", "selector": "main a[href='/loja/']", "state": "visible" },
+    { "id": "telefone-contato", "route": "/contato/", "selector": "main a[href='tel:+5519999999999']", "state": "visible" }
+  ]
+}

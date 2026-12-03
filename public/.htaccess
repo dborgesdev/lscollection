@@ -1,0 +1,11 @@
+DirectoryIndex index.html
+DirectorySlash On
+ErrorDocument 404 /404.html
+RedirectMatch 404 "^/(produto|categoria|colecao)/?$"
+
+<IfModule mod_headers.c>
+  Header always set X-Robots-Tag "noindex, follow" "expr=%{QUERY_STRING} != '' && %{REQUEST_URI} =~ m#^/(loja|categoria|colecao)(/|$)#"
+  <FilesMatch "\.[A-Za-z0-9_-]{8,}\.(js|css|woff2)$|-[A-Za-z0-9_-]{8,}\.(js|css|woff2)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>
